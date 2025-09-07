@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eco-Friendly Alternative Finder</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup-container">
+    <div class="header">
+      <span class="logo">🌱</span>
+      <h1>Eco Alternative Finder</h1>
+    </div>
+    
+    <div class="status-section">
+      <div id="status-message" class="status-message">
+        <p>Ready to find eco-friendly alternatives!</p>
+      </div>
+    </div>
+
+    <div class="content">
+      <div class="info-card">
+        <h3>How it works:</h3>
+        <ol>
+          <li>Navigate to any Amazon product page</li>
+          <li>Click the green "Find Eco Alternatives" button</li>
+          <li>View sustainable alternatives instantly</li>
+        </ol>
+      </div>
+
+      <div class="stats-card" id="stats-card">
+        <h3>Your Impact:</h3>
+        <div class="stats">
+          <div class="stat-item">
+            <span class="stat-number" id="products-checked">0</span>
+            <span class="stat-label">Products Checked</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" id="alternatives-found">0</span>
+            <span class="stat-label">Alternatives Found</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="action-buttons">
+        <button id="check-current-page" class="btn btn-primary">
+          Check Current Page
+        </button>
+        <button id="settings-btn" class="btn btn-secondary">
+          Settings
+        </button>
+      </div>
+
+      <div id="settings-panel" class="settings-panel" style="display: none;">
+        <h3>Settings</h3>
+        <div class="api-key-section">
+          <label for="api-key-input" style="display: block; margin-bottom: 5px; font-weight: 600;">
+            Anthropic API Key:
+          </label>
+          <input type="password" id="api-key-input" placeholder="sk-ant-..." style="width: 100%; padding: 8px; margin-bottom: 10px; border: 1px solid #ddd; border-radius: 4px;">
+          <button id="save-api-key" class="btn btn-primary" style="width: 100%; margin-bottom: 15px;">Save API Key</button>
+          <p style="font-size: 11px; color: #666; margin-bottom: 15px;">
+            Get your API key from <a href="https://console.anthropic.com/" target="_blank">console.anthropic.com</a>
+          </p>
+        </div>
+        <label class="checkbox-label">
+          <input type="checkbox" id="auto-check" checked>
+          <span>Automatically check products</span>
+        </label>
+        <label class="checkbox-label">
+          <input type="checkbox" id="show-notifications">
+          <span>Show notifications</span>
+        </label>
+      </div>
+    </div>
+
+    <div class="footer">
+      <p>Making shopping more sustainable, one product at a time!</p>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
